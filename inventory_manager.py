@@ -3,6 +3,7 @@ class InventoryManager:
         self.items = []
 
     def add_item(self, name, price, quantity):
+                # Здесь нужно добавить проверку: if price < 0: raise ValueError
         item = {
             "name": name,
             "price": price,
