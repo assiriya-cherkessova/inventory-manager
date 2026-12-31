@@ -22,8 +22,9 @@ class InventoryManager:
                 f"Количество: {item['quantity']}"
             )
 
-        # TODO: добавить проверку на отрицательную цену. 
-        def calculate_total_value(self):
+            # TODO: добавить проверку на отрицательную цену.
+    # FIXME: возможно переполнение.
+    def calculate_total_value(self):
         total = 0
         for item in self.items:
             total += item["price"] * item["quantity"]
